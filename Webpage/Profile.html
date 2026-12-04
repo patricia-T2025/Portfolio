@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Declares the document type and page language. -->
+    <meta charset="UTF-8">
+    <!-- Makes the profile page responsive. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Browser-tab title. -->
+    <title>Profile</title>
+    <!-- Loads the author profile stylesheet. -->
+    <link rel="stylesheet" href="./Profile.css">
+    <link rel="stylesheet" href="../Shared-nav.css">
+</head>
+<body>
+    <header class="site-navbar">
+        <a class="site-brand" href="../index.html" aria-label="Patricia's home">Patricia</a>
+        <nav aria-label="Main navigation">
+            <a href="../index.html"><span class="nav-icon" aria-hidden="true">⌂</span><span>Home</span></a>
+            <a href="../index.html#Contents"><span class="nav-icon" aria-hidden="true">▦</span><span>Contents</span></a>
+            <a href="./Connect.html"><span class="nav-icon" aria-hidden="true">✉</span><span>Connect</span></a>
+            <a href="./Report.html"><span class="nav-icon" aria-hidden="true">✎</span><span>Feedback</span></a>
+        </nav>
+    </header>
+
+    <!-- Main profile page content. -->
+    <main class="profile-page">
+        <section class="profile-section" aria-labelledby="profile-title">
+            <!-- Card containing the author's heading, photograph, and details. -->
+            <article class="profile-card">
+                <header class="profile-header">
+                    <!-- Profile label, name, and education summary. -->
+                    <span class="badge">About the Author</span>
+                    <h1 id="profile-title">Patricia T. Talan</h1>
+                    <p class="subtitle">A 2nd year college student at the Catanduanes State Univeristy.</p>
+                </header>
+
+                <div class="profile-content">
+                    <div class="img-wrapper">
+                        <img src="../Photos/Profile.jpg" alt="Patricia T. Talan" class="content-img">
+                        <div class="img-glow"></div>
+                    </div>
+
+                    <!-- Biography paragraph and personal-information list. -->
+                    <div class="profile-details">
+                        <p>
+                            Patricia is currently taking Computer Science under the college of Information and Communications Technology at Catanduanes State University, also known as CatSU. She graduated elementary at Virac Pilot Elementary School (2019), completed junior high under the Special Program in the Arts (2023), and graduated senior high under the Humanities and Social Sciences Program of the academic track at Catanduanes National High School (2025).
+                        </p>
+
+                        <!-- Key profile facts displayed as labeled list items. -->
+                        <ul class="highlights-list">
+                            <li><b>Name:</b> Patricia Tuplano Talan.</li>
+                            <li><b>Age:</b> 19.</li>
+                            <li><b>Birthdate:</b> June 9, 2007.</li>
+                            <li><b>Address:</b> P. Burgos St., Gogon Sirangan, Virac, Catanduanes, 4800, Region V, Philippines.</li>
+                            <li><b>Status:</b> In a relationship pero hindi niya alam.</li>
+                            <li><b>Hobbies:</b> Reading, dancing, singing, and playing instruments.</li>
+                            <li><b>Motto:</b> Walk with faith and not with fear. For he walks with you.</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="worship-section" aria-labelledby="worship-title">
+            <article class="worship-card">
+                <header class="worship-header">
+                    <!-- Section label and title. -->
+                    <span class="badge">Jesus the Center Fellowship of the Philippine Island.</span>
+                    <h1 id="worship-title">Patricia's Worship Ministry Journey</h1>
+                </header>
+
+                <div class="worship-content">
+                    <p>
+                        Patricia has been actively involved in the worship ministry of her local church, <b>Jesus the Center Fellowship of the Philippine Islands</b>, where she continues to pursue her passion and contribute to enhancing the worship experience for the congregation. Her dedication to serving through music and worshipping has been a significant part of her personal and spiritual growth.
+                    </p>
+                    <div class="worship-gallery">
+                        <img src="../Worship/First Service.jpg" alt="Patricia serving during a worship service" class="content-img">
+                        <img src="../Worship/Jesus Reigns 1.jpg" alt="Patricia at the Jesus Reigns event" class="content-img">
+                        <img src="../Worship/Second 1.jpg" alt="Patricia performing at a worship event" class="content-img"> 
+                        <img src="../Worship/Us.jpg" alt="Patricia with fellow worship ministry members" class="content-img">
+                        <img src="../Worship/Jesus Reigns.jpg" alt="Patricia and her worship team" class="content-img">
+                    </div>
+                    <p>
+                        After talking with her friends from an organization called <b>Hablon Dawani Society of Performing Arts</b> and being inspired by their performances, Patricia decided to join the worship ministry of her friends'church. She has been serving since then, and her life has changed so much when she felt God's presence in her life. She has been able to grow spiritually and personally through her involvement in the worship ministry, and she continues to be a dedicated member of the team.
+                    </p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Loads shared secondary-page interactions. -->
+    <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,428 @@
+/* Homepage stylesheet: defines the shared dark theme, layout, cards, links, and responsive behavior. */
+/* --- Global Styles & Resets --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html, body {
+    /* Keeps anchor navigation and programmatic scrolling animated. */
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(180deg, #f8f3ee 0%, #f3ebdf 100%);
+    color: #2f2a28;
+    line-height: 1.6;
+    padding: 20px 8%;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: #d8c6b1;
+    margin: 15px 0 40px 0;
+}
+
+/* --- Header & Navigation --- */
+.navbar nav {
+    position: relative;
+    padding: 15px 20px;
+    background: rgba(255, 253, 249, 0.96);
+    border-radius: 60px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0, 15px, 35px rgba(0, 0, 0, 0.5);
+    border: 0.5px solid #ccc;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar a {
+    color: #6c584d;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #9d6b46;
+    opacity: 0.9;
+}
+
+.btn-nav {
+    color: #281a11 !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn-nav:hover {
+    background: linear-gradient(135deg, #8e6a49, #b47d5d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* --- Home Section --- */
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.home-container {
+    /* Places the profile image beside the introductory text on wide screens. */
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 900px;
+    background: rgba(255, 253, 249, 0.96);
+    padding: 40px;
+    border-radius: 18px;
+    border: 1px solid #d8c8b4;
+    box-shadow: 0 16px 32px rgba(80, 60, 42, 0.10);
+}
+
+.home-image-wrapper,
+.img-wrapper,
+.image-wrapper {
+    position: relative;
+}
+
+.home-image-wrapper {
+    width: 220px;
+    height: 220px;
+    flex: 0 0 220px;
+    margin: 0 auto;
+}
+
+.home-text {
+    min-width: 0;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    border: 3px solid #a9744c;
+    border-radius: 75%;
+    position: relative;
+    z-index: 2;
+}
+
+.img-glow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(148, 109, 82, 0.32);
+    border-radius: 50%;
+    filter: blur(20px);
+    opacity: 0.8;
+    z-index: 1;
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(153, 112, 78, 0.12);
+    color: #8d684d;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.home-text h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: #2d241f;
+}
+
+.gradient-text {
+    /* Clips the gradient to the text to create the colored name effect. */
+    background: linear-gradient(135deg, #6c4a3a, #b7885a);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.bio {
+    color: #4d433d;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.home-btns p {
+    color: #6c584d;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+/*CTA / Intro / Article*/
+.cta-section {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn-more {
+    display: inline-block;
+    background: linear-gradient(135deg, #9d734f, #b68a5a);
+    color: #fffaf5;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 12px 32px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.btn-more:hover {
+    background: linear-gradient(135deg, #b3865d, #c49a6c);
+    transform: translateY(-2px);
+}
+
+.About {
+    padding: 12px 32px;
+    border-radius: 20px;
+    text-align: center;
+    color: #fbe6dc;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 15px 15px;
+}
+
+.intro-text {
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    padding: 30px;
+    background: rgba(255, 253, 249, 0.96);
+    border-radius: 16px;
+    border: 1px solid #d8c8b4;
+    box-shadow: 0 16px 32px rgba(80, 60, 42, 0.10);
+    text-align: center;
+}
+
+.intro-text h2 {
+    color: #2d241f;
+    font-size: 1.8rem;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+.intro-text p {
+    color: #5d524d;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.reveal-article {
+    /* Animates this optional article as it enters the viewport. */
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #1e293b;
+    border-radius: 12px;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    animation: revealOnScroll linear both;
+    animation-timeline: view();
+    animation-range: entry 15% cover 40%;
+}
+
+/*Contents Section*/
+#Contents {
+    padding: 40px 0;
+}
+
+.contents-card {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255, 253, 249, 0.96);
+    border: 1px solid #d8c8b4;
+    border-radius: 16px;
+    box-shadow: 0 16px 32px rgba(80, 60, 42, 0.10);
+}
+
+.contents-card h2 {
+    text-align: center;
+    color: #2d241f;
+    margin-bottom: 24px;
+    font-size: 1.8rem;
+}
+
+.content-body {
+    /* Keeps each image/link pair together through the content list. */
+    display: block;
+}
+
+.img-wrapper {
+    flex-shrink: 0;
+}
+
+.content-img,
+.me-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border: 3px solid #a9744c;
+    border-radius: 12px;
+    position: relative;
+    z-index: 2;
+}
+
+.me-img {
+    object-position: top center;
+}
+
+.content-list {
+    /* Removes default list spacing so each row can be aligned consistently. */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.content-item {
+    /* Aligns each preview image directly with its matching link. */
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.item-title {
+    display: inline-block;
+    color: #2f2a28;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.item-title:hover {
+    color: #b7764e;
+    transform: translateX(5px);
+}
+
+.item-title,
+a.item-title {
+    display: inline-block;
+    color: #2f2a28;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.item-title:hover,
+a.item-title:hover {
+    color: #8d684d;
+    transform: translateX(5px);
+}
+
+/*Extra Styling*/
+.home-btns p,
+.intro-text p,
+.About {
+    color: #5d524d;
+}
+
+/*footer*/
+.classic-footer {
+    border-top: 1px solid #d8c8b4;
+    margin-top: 50px;
+    padding: 22px 0 12px;
+    text-align: center;
+    color: #6c584d;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 0.72rem;
+    background: rgba(250, 246, 241, 0.7);
+}
+
+.classic-footer p {
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    /* Stacks homepage content for smaller screens. */
+    body {
+        padding: 20px 5%;
+    }
+
+    .home-container,
+    .content-body {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .content-list {
+        width: 100%;
+        padding-left: 0;
+    }
+
+    .About {
+        margin: 10px 0;
+        padding: 0;
+    }
+
+    .intro-text {
+        margin: 0 auto 18px;
+        padding: 20px 16px;
+        max-width: 100%;
+    }
+
+    .intro-text h2 {
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+
+    .intro-text p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .content-body {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .content-list {
+        padding-left: 0;
+    }
+
+    .content-item {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
+
+/* Keyframe animation for sliding and fading in */
+@keyframes revealOnScroll {
+    /* Defines the starting and ending states used by reveal-article. */
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
