@@ -1,0 +1,290 @@
+/* Contact-page stylesheet: formats the centered contact card, buttons, disclaimer, and mobile layout. */
+/* --- Global Resets & Base Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    position: relative;
+    background: linear-gradient(180deg, #f8f3ee 0%, #f4eadf 100%);
+    color: #2d241f;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.back-link {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 10;
+    color: #8d684d;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.back-link:hover {
+    color: #b7865f;
+}
+
+/* --- Connect Page Layout --- */
+.Connect-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Connect-card {
+    background-color: #fffdf9;
+    border: 1px solid #dcc8b1;
+    border-radius: 16px;
+    padding: 40px;
+    max-width: 620px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 18px 34px rgba(80, 60, 42, 0.10);
+}
+
+.Connect-card header {
+    margin-bottom: 24px;
+}
+
+.Connect-card h2 {
+    font-size: 2.2rem;
+    color: #8d684d;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+.intro {
+    color: #5c504b;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.intro b {
+    color: #2d241f;
+}
+
+/* --- Connect Buttons --- */
+.Connect-buttons {
+    /* Arranges contact links in a row and allows wrapping when needed. */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 28px 0;
+}
+
+.btn-Connect {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: transparent;
+    color: #8d684d;
+    border: 2px solid #8d684d;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: 700;
+    min-width: 180px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.3s ease, transform 0.2s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    z-index: 0;
+}
+
+.btn-Connect::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, #a76d47 0%, #8d684d 100%);
+    transform: translateY(100%);
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    z-index: -1;
+}
+
+.btn-Connect::after {
+    content: "";
+    position: absolute;
+    left: 10%;
+    bottom: -25%;
+    width: 80%;
+    height: 35%;
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 50%;
+    filter: blur(8px);
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.35s ease;
+    transform: translateY(20px);
+}
+
+.email-btn {
+    color: #1a73e8;
+    border-color: #1a73e8;
+}
+
+.email-btn::before {
+    background: linear-gradient(180deg, #EA4335 0%, #FBBC05 30%, #34A853 66%, #4285F4 100%);
+}
+
+.facebook-btn {
+    color: #1877f2;
+    border-color: #1877f2;
+}
+
+.facebook-btn::before {
+    background: linear-gradient(180deg, #3b82f6 0%, #1877f2 100%);
+}
+
+.instagram-btn {
+    color: #e1306c;
+    border-color: #e1306c;
+}
+
+.instagram-btn::before {
+    background: linear-gradient(180deg, #f58529 0%, #dd2a7b 50%, #8134af 100%);
+}
+
+.btn-Connect:hover {
+    color: #fffaf5;
+    border-color: currentColor;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(24, 119, 242, 0.18);
+}
+
+.btn-Connect:hover::before {
+    transform: translateY(0);
+}
+
+.btn-Connect:hover::after {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.feedback-section {
+    margin: 32px 0;
+    padding-top: 28px;
+    border-top: 1px solid #dcc8b1;
+    text-align: left;
+}
+
+.feedback-section h3 {
+    margin-bottom: 8px;
+    color: #2d241f;
+    font-size: 1.4rem;
+}
+
+.feedback-intro {
+    margin-bottom: 20px;
+    color: #5c504b;
+}
+
+#feedback-form {
+    display: grid;
+    gap: 10px;
+}
+
+#feedback-form label {
+    color: #2d241f;
+    font-weight: 600;
+}
+
+#feedback-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbb49d;
+    border-radius: 8px;
+    background: #fff;
+    color: #2d241f;
+    font: inherit;
+}
+
+#feedback-form textarea {
+    resize: vertical;
+}
+
+#feedback-form textarea:focus {
+    outline: 3px solid rgba(141, 104, 77, 0.2);
+    border-color: #8d684d;
+}
+
+.feedback-submit {
+    justify-self: start;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+.feedback-submit:disabled {
+    cursor: wait;
+    opacity: 0.65;
+    transform: none;
+}
+
+.feedback-status {
+    min-height: 1.5em;
+    color: #5c504b;
+}
+
+.feedback-status[data-state="error"] {
+    color: #a32626;
+}
+
+.feedback-status[data-state="success"] {
+    color: #267342;
+}
+
+
+/* --- Disclaimer --- */
+.disclaimer {
+    background-color: rgba(246, 224, 212, 0.9);
+    border: 1px solid rgba(224, 100, 51, 0.25);
+    border-radius: 10px;
+    padding: 18px 20px;
+    text-align: left;
+    color: #5c504b;
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+
+/* --- Responsive Layout --- */
+@media (max-width: 700px) {
+    /* Makes contact actions full-width and vertically stacked on small screens. */
+    .back-link {
+        top: 15px;
+        left: 15px;
+    }
+
+    .Connect-card {
+        padding: 25px 20px;
+    }
+
+    .Connect-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn-Connect,
+    .back-link {
+        width: 100%;
+    }
+
+    .btn-Connect {
+        min-width: 0;
+    }
+}

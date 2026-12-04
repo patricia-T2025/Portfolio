@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report a Problem</title>
+    <link rel="stylesheet" href="./Report.css">
+    <link rel="stylesheet" href="../Shared-nav.css">
+</head>
+<body class="report-page">
+    <header class="site-navbar">
+        <a class="site-brand" href="../index.html" aria-label="Patricia's home">Patricia</a>
+        <nav aria-label="Main navigation">
+            <a href="../index.html"><span class="nav-icon" aria-hidden="true">⌂</span><span>Home</span></a>
+            <a href="../index.html#Contents"><span class="nav-icon" aria-hidden="true">▦</span><span>Contents</span></a>
+            <a href="./Connect.html"><span class="nav-icon" aria-hidden="true">✉</span><span>Connect</span></a>
+            <a href="./Report.html" aria-current="page"><span class="nav-icon" aria-hidden="true">✎</span><span>Feedback</span></a>
+        </nav>
+    </header>
+
+    <main class="report-main">
+        <article class="report-card">
+            <header>
+                <h2>Report a Problem</h2>
+                <p class="intro">Describe your concern below. Your feedback will be sent with your email address and will be reviewed by our team with full confidentiality. Your voice matters.</p>
+            </header>
+
+            <section class="report-form-section" aria-labelledby="feedback-title">
+                <h3 id="feedback-title">What is your concern?</h3>
+                <form id="feedback-form">
+                    <label for="feedback-message">Your comment</label>
+                    <textarea id="feedback-message" name="message" rows="5" maxlength="5000" required></textarea>
+
+                    <button class="report-submit" type="submit">Submit Problem</button>
+                    <p id="feedback-status" class="feedback-status" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+        </article>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>

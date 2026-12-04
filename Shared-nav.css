@@ -1,0 +1,195 @@
+/* Shared Instagram-inspired sidebar and profile story highlights. */
+body {
+    padding: 24px 36px 24px 108px !important;
+}
+
+.site-navbar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    width: 76px;
+    overflow: hidden;
+    padding: 28px 10px;
+    border-right: 1px solid #e6e1dc;
+    background: rgba(255, 253, 249, 0.98);
+    transition: width 0.25s ease, box-shadow 0.25s ease;
+}
+
+.site-navbar:hover,
+.site-navbar:focus-within {
+    width: 228px;
+    box-shadow: 12px 0 28px rgba(45, 36, 31, 0.12);
+}
+
+.site-brand {
+    display: block;
+    overflow: hidden;
+    margin: 8px 12px 36px;
+    color: #2d241f;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.65rem;
+    font-weight: 700;
+    letter-spacing: -0.06em;
+    text-decoration: none;
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+}
+
+.site-navbar:hover .site-brand,
+.site-navbar:focus-within .site-brand {
+    opacity: 1;
+}
+
+.site-navbar nav {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 8px;
+}
+
+.site-navbar nav a {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 14px;
+    min-height: 48px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    color: #2d241f;
+    font-size: 0.98rem;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s ease, transform 0.2s ease, padding 0.25s ease;
+}
+
+.site-navbar nav a > span:not(.nav-icon) {
+    overflow: hidden;
+    max-width: 0;
+    opacity: 0;
+    transition: max-width 0.25s ease, opacity 0.15s ease;
+}
+
+.site-navbar:hover nav a > span:not(.nav-icon),
+.site-navbar:focus-within nav a > span:not(.nav-icon) {
+    max-width: 150px;
+    opacity: 1;
+}
+
+.site-navbar nav a:hover {
+    background: #f3eee9;
+    transform: translateX(2px);
+}
+
+.site-navbar nav a[aria-current="page"] {
+    font-weight: 700;
+}
+
+.nav-icon {
+    display: inline-flex;
+    flex: 0 0 26px;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.55rem;
+    line-height: 1;
+}
+
+.home-container,
+.contents-card,
+.profile-card,
+.dfot-card,
+.Connect-card,
+.disclaimer,
+.reveal-article {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.classic-footer {
+    border-top: 0;
+    background: transparent;
+}
+
+.about-section .intro-text {
+    background: rgba(255, 140, 0, 0.2);
+    border: 1px solid rgba(255, 140, 0, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 0 24px rgba(255, 140, 0, 0.2);
+}
+
+.top-section .home {
+    margin-bottom: 24px;
+}
+
+@media (max-width: 900px) {
+    body {
+        padding: 20px 5% 92px !important;
+    }
+
+    .site-navbar {
+        inset: auto 0 0;
+        flex-direction: row;
+        justify-content: center;
+        width: 100%;
+        height: calc(68px + env(safe-area-inset-bottom));
+        overflow: visible;
+        padding: 6px 10px env(safe-area-inset-bottom);
+        border-top: 1px solid #e6e1dc;
+        border-right: 0;
+        background: rgba(255, 253, 249, 0.98);
+        transition: none;
+        box-shadow: none;
+    }
+
+    .site-navbar:hover,
+    .site-navbar:focus-within {
+        width: 100%;
+        box-shadow: none;
+    }
+
+    .site-brand {
+        display: none;
+    }
+
+    .site-navbar nav {
+        flex-direction: row;
+        justify-content: space-around;
+        width: 100%;
+        gap: 4px;
+    }
+
+    .site-navbar nav a {
+        flex-direction: column;
+        justify-content: center;
+        gap: 2px;
+        min-width: 58px;
+        min-height: 52px;
+        padding: 4px 8px;
+        font-size: 0.68rem;
+    }
+
+    .site-navbar nav a > span:not(.nav-icon) {
+        max-width: none;
+        opacity: 1;
+    }
+
+    .site-navbar nav a:hover {
+        transform: none;
+    }
+
+    .nav-icon {
+        font-size: 1.35rem;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-navbar nav a {
+        transition: none;
+    }
+}

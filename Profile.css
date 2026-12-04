@@ -1,0 +1,318 @@
+/* --- Global Styles & Resets --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --bg: #f6efe8;
+    --panel: #fffdf9;
+    --panel-border: #dcc8b1;
+    --text: #2d241f;
+    --muted: #5c504b;
+    --primary: #8d684d;
+    --primary-soft: rgba(141, 104, 77, 0.12);
+    --shadow: rgba(80, 60, 42, 0.12);
+}
+
+body {
+    background: linear-gradient(180deg, #f8f3ee 0%, #f2e7da 100%);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 20px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* --- Navbar --- */
+.navbar {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 20px;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.btn-back {
+    color: var(--primary);
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.btn-back:hover {
+    color: #7dd3fc;
+}
+
+/* --- Profile Card --- */
+.profile-page {
+    width: 100%;
+    max-width: 1000px;
+    min-width: 0;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+}
+
+.profile-section,
+.worship-section {
+    grid-column: 1 / -1;
+}
+
+.profile-section,
+.worship-section,
+.hd-section,
+.hdt-section {
+    width: 100%;
+    min-width: 0;
+}
+
+.profile-card,
+.worship-card,
+.hd-card,
+.hdt-card {
+    width: 100%;
+    background-color: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 18px;
+    padding: 40px;
+    box-shadow: 0 18px 34px var(--shadow);
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.badge {
+    display: inline-block;
+    background-color: var(--primary-soft);
+    color: var(--primary);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.profile-header h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--text);
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* --- Content Layout --- */
+.profile-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.img-wrapper {
+    position: relative;
+    width: 260px;
+    height: 260px;
+    flex-shrink: 0;
+}
+
+.content-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    border: 3px solid var(--primary);
+    border-radius: 16px;
+    display: block;
+    position: relative;
+    z-index: 2;
+}
+
+.img-glow {
+    position: absolute;
+    inset: 0;
+    background: var(--primary);
+    border-radius: 16px;
+    filter: blur(22px);
+    opacity: 0.35;
+    z-index: 1;
+}
+
+.profile-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.profile-details p {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.highlights-list {
+    display: grid;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.highlights-list li {
+    color: var(--muted);
+    font-size: 0.98rem;
+    line-height: 1.7;
+}
+
+.highlights-list b {
+    color: var(--text);
+}
+
+/* --- Worship Section --- */
+.worship-card {
+    width: 100%;
+    background-color: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 18px;
+    padding: 40px;
+    box-shadow: 0 18px 34px var(--shadow);
+}
+
+.worship-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.worship-header h1 {
+    color: var(--text);
+    font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+    line-height: 1.2;
+}
+
+.worship-content > p {
+    max-width: 800px;
+    margin: 0 auto 24px;
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.hdt-content > p {
+    max-width: 800px;
+    margin: 0 auto 24px;
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.worship-gallery {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.worship-gallery .content-img {
+    grid-column: span 2;
+    width: 100%;
+    height: 280px;
+    border: 3px solid var(--primary);
+    border-radius: 16px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.worship-gallery .content-img:nth-last-child(2) {
+    grid-column: 2 / span 2;
+}
+
+.worship-gallery .content-img:last-child {
+    grid-column: 4 / span 2;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 18px 5%;
+    }
+
+    .profile-page {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-card,
+    .worship-card,
+    .hd-card,
+    .hdt-card {
+        padding: 24px 20px;
+    }
+
+    .profile-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .img-wrapper {
+        width: 220px;
+        height: 220px;
+        margin: 0 auto;
+    }
+
+    .content-img {
+        margin: 0 auto;
+    }
+
+    .profile-details {
+        width: 100%;
+        align-items: center;
+    }
+
+    .highlights-list {
+        width: 100%;
+        text-align: left;
+    }
+
+    .worship-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .worship-gallery .content-img {
+        grid-column: auto;
+        height: auto;
+        max-height: 380px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

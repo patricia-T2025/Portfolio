@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Defines the document type and the language used by the page. -->
+    <meta charset="UTF-8">
+    <!-- Makes the layout scale correctly on phones and tablets. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Text shown in the browser tab. -->
+    <title>Patricia's Portfolio</title>
+    <!-- Loads the stylesheet used by the homepage. -->
+    <link rel="stylesheet" href="./Webpage/Homepage.css">
+    <link rel="stylesheet" href="./Shared-nav.css">
+</head>
+
+<body>
+    <!-- Top area containing navigation and the home introduction. -->
+    <div class="top-section">
+        <header class="site-navbar">
+            <a class="site-brand" href="./index.html" aria-label="Patricia's home">Patricia</a>
+            <nav aria-label="Main navigation">
+                <a href="./index.html" aria-current="page"><span class="nav-icon" aria-hidden="true">⌂</span><span>Home</span></a>
+                <a href="#Contents"><span class="nav-icon" aria-hidden="true">▦</span><span>Contents</span></a>
+                <a href="./Webpage/Connect.html"><span class="nav-icon" aria-hidden="true">✉</span><span>Connect</span></a>
+                <a href="./Webpage/Report.html"><span class="nav-icon" aria-hidden="true">✎</span><span>Feedback</span></a>
+            </nav>
+        </header>
+        
+        <main>
+            <!-- Home section with the profile image and short introduction. -->
+            <section class="home">
+                <div class="home-container">
+                    <div class="home-image-wrapper">
+                        <!-- Main profile picture -->
+                        <img src="./Photos/Profile.jpg" alt="Profile Picture" class="profile-img">
+                        <!-- Decorative blurred glow behind the picture. -->
+                        <div class="img-glow"></div>
+                    </div>
+
+                    <div class="home-text">
+                        <!-- Small label describing the page. -->
+                        <span class="badge">STUDENT PROFILE</span>
+                        <!-- JavaScript updates the first name inside this heading. -->
+                        <h1 class="Name">Hi, I'm <span class="gradient-text">Pat!</span></h1>
+                        <!-- JavaScript replaces this text with the bio variable. -->
+                        <p class="bio">
+                            I'm a 2nd year college student that is under the program of Computer Science at the Catanduanes State University. This is my personal website. If you have questions, kindly connect with me to learn more about my journey and experiences. 
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+
+        <!-- Contents section linking to the detailed pages. -->
+        <section id="Contents">
+            <article class="contents-card">
+                <header>
+                    <h2>Contents</h2>
+                </header>
+
+                <div class="content-body">
+                    <!-- Each list item contains its matching preview image and page link. -->
+                    <ol class="content-list">
+                        <li class="content-item">
+                            <div class="img-wrapper">
+                                <!-- Preview image for the Sining Tanghalan page. -->
+                                <img src="./Photos/Photo1.JPG" alt="Dance Competitions" class="content-img">
+                                <div class="img-glow"></div>
+                            </div>
+                            <a href="./Webpage/DFOT.html" class="item-title">Dance Competitions</a>
+                        </li>
+                        <li class="content-item">
+                            <div class="img-wrapper">
+                                <!-- Preview image for the About Me page. -->
+                                <img src="./Photos/Profile.jpg" alt="About Me" class="me-img">
+                                <div class="img-glow"></div>
+                            </div>
+                            <a href="./Webpage/Profile.html" class="item-title">About Me</a>
+                        </li>
+                    </ol>
+                </div>
+            </article>
+        </section>
+
+
+
+    <!-- Footer containing the copyright notice. -->
+    <footer class="classic-footer">
+        <p>© 2026 Patricia T. Talan. All rights reserved.</p>
+    </footer>
+
+    <!-- Loads homepage behavior after the page markup. -->
+    <script src="index.js"></script>
+</body>
+</html>

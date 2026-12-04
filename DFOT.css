@@ -1,0 +1,245 @@
+/* Event-page stylesheet: controls the dark theme, event card, photographs, and responsive layout. */
+/* --- Global Styles & Resets --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(180deg, #f8f3ee 0%, #f1e4d3 100%);
+    color: #2d241f;
+    line-height: 1.6;
+    padding: 20px 8%;
+}
+
+/* --- Navigation --- */
+.navbar nav {
+    display: flex;
+    align-items: center;
+}
+
+.btn-back {
+    color: #8d684d;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: color 0.3s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+.btn-back:hover {
+    color: #b7865f;
+    transform: translateX(-4px);
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: #d8c6b1;
+    margin: 15px 0 40px 0;
+}
+
+/* --- Main Card --- */
+.dfot-card {
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(255, 253, 249, 0.96);
+    border: 1px solid #dcc8b1;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 18px 34px rgba(80, 60, 42, 0.10);
+}
+
+/* --- Header Section --- */
+.dfot-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(141, 104, 77, 0.12);
+    color: #8d684d;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.dfot-header h1 {
+    font-size: 2rem;
+    color: #2d241f;
+    margin-bottom: 8px;
+}
+
+.dfot-header .subtitle {
+    color: #8d684d;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.subtitle {
+    color: #5c504b;
+    font-size: 1rem;
+}
+
+/* --- Body Layout (Image + Text) --- */
+.dfot-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 0;
+    margin-bottom: 40px;
+}
+
+/* Image with Glow Effect */
+.img-wrapper {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.content-img {
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    object-position: center;
+    border: 3px solid #b68a5a;
+    border-radius: 12px;
+    display: block;
+    position: relative;
+    z-index: 2;
+    margin: 25px;
+}
+
+.img-glow {
+    /* Creates a blurred decorative layer behind the event image. */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 240px;
+    height: 240px;
+    background: rgba(182, 138, 90, 0.28);
+    border-radius: 12px;
+    filter: blur(20px);
+    opacity: 0.7;
+    z-index: 1;
+}
+
+.dfot-content > .img-wrapper {
+    width: 290px;
+    max-width: 290px;
+}
+
+/* Details Section */
+.dfot-details {
+    flex-grow: 1;
+}
+
+.dfot-details .event-subtitle {
+    color: #2d241f;
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+}
+
+.dfot-details p {
+    color: #5c504b;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+.highlights-list {
+    list-style: none;
+    padding: 0;
+}
+
+.highlights-list li {
+    color: #5c504b;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+    padding-left: 15px;
+    position: relative;
+}
+
+.highlights-list li::before {
+    content: "•";
+    color: #8d684d;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.highlights-list b {
+    color: #5c504b;
+}
+
+.kasanggayahan-section {
+    margin-top: 24px;
+    padding-top: 32px;
+    border-top: 1px solid #d8c6b1;
+}
+
+.kasanggayahan-header {
+    margin-bottom: 24px;
+}
+
+.kasanggayahan-header h2 {
+    color: #5c504b;
+    font-size: 1.6rem;
+    line-height: 1.3;
+    text-align: center;
+}
+
+.kasanggayahan-content {
+    display: grid;
+    grid-template-columns: 290px minmax(0, 1fr);
+    align-items: start;
+    gap: 0;
+}
+
+.kasanggayahan-gallery {
+    width: 100%;
+    max-width: 500px;
+}
+
+.kasanggayahan-gallery .content-img {
+    width: 240px;
+    height: 240px;
+    margin: 25px;
+    object-fit: cover;
+}
+
+.kasanggayahan-details p {
+    color: #5c504b;
+    margin-bottom: 16px;
+    font-size: 0.95rem;
+}
+
+
+/* --- Responsive Layout --- */
+@media (max-width: 700px) {
+    /* Converts the image/text row into a vertically stacked mobile layout. */
+    .dfot-card {
+        padding: 25px;
+    }
+
+    .dfot-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .kasanggayahan-content {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .kasanggayahan-details {
+        text-align: left;
+    }
+
+    .highlights-list li {
+        text-align: left;
+    }
+}
